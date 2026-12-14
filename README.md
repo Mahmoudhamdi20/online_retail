@@ -9,13 +9,9 @@ Apriori/FP-Growth rules, a rule-based recommender, a Streamlit dashboard, a rule
    It cleans the data, mines everything, saves all result files and writes **Smart-Retail-FINAL.zip**.
 4. `python -m streamlit run app.py`
 
-## Run the dashboard in VS Code (if you already have the result files)
-1. Open this folder in VS Code and open a terminal (Ctrl+`).
-2. `python -m venv .venv` then activate it (Windows: `.venv\Scripts\activate`, Mac/Linux: `source .venv/bin/activate`).
-3. `pip install -r requirements.txt`
-4. Put the files the notebook saved into the project (download the `data/processed/` and `models/` folders from Colab):
-   `data/processed/` (csv files, `eda/` folder, `basket_matrix.npz`) and `models/` (`*.joblib`, `rfm_config.json`).
-5. `streamlit run app.py`  → opens http://localhost:8501
+## Run the dashboard in VS Code 
+1. Open this folder in VS Code.
+2. `streamlit run app.py`  → opens http://localhost:8501
 
 The app never reads the raw dataset and never retrains; it loads the small saved results.
 If a file is missing the app tells you which one.
